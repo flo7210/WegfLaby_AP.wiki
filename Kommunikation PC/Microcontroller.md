@@ -1,4 +1,4 @@
-Kommunikation PC - Microcontroller
+Kommunikation PC/Microcontroller
 ==================================
 
 Kommunikationsmodell
