@@ -20,7 +20,7 @@ Antwort
 *Antworten* bestehen genau zwei Zeichen. Der Microcontroller wird nur Antworten geben, wenn sich der Ball balanciert hat. Er kann folgende Antworten geben:
 
 - `=1`, wenn der Ball den Zielpunkt erreicht hat.
-- `=2`, wenn der Ball den Zielpunkt nicht erreicht hat und (wahrscheinlich) nie erreichen wird.
+- `=2`, wenn der Ball den Zielpunkt nicht erreicht hat und vermutlich nie erreichen wird.
 
 Hier heißt *Zielpunkt erreichen*, wenn sich der Ball in einer festgelegten unmittelbaren Umgebung des Zielpunktes befindet. Die Variable `uint8_t destinationFuzzy`, die die Größe der Umgebung festlegt, liegt in `main.c`. Die Norm, die diese Umgebung beschreibt, wird in der folgenden Funktion in `main.c` angegeben:
 
