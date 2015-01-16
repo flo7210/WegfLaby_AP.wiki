@@ -17,6 +17,8 @@ Antwort
 - `=`, wenn die Kugel sich balanciert hat.
 - `:`, sonst.
 
+*Bemerkung:* Hat sich die Kugel balanciert, so muss die Kugel nicht notwendigerweise am Zielpunkt sein.
+
 Befehle
 -------
 
