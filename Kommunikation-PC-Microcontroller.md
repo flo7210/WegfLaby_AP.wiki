@@ -26,4 +26,4 @@ Ein *Befehl* ist genau sieben Zeichen lang und hat die folgende Syntax:
 [x-coord],[y-coord]
 ```
 
-Der Befehl wird genau dann vom Microcontroller angenommen, wenn die Kugel balanciert ist.
+Der Befehl wird nur dann vom Microcontroller angenommen, wenn die Kugel balanciert ist.
