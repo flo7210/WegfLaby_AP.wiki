@@ -12,7 +12,7 @@ Antwort
 [sign][x-coord],[y-coord]
 ```
 
-`[sign]` ist von der folgenden Form:
+`[x-coord]` und `[y-coord]` sind dreistellige Zahlen zwischen `025` und `555`, die die Koordinaten der Kugel entspricht. `[sign]` ist von der folgenden Form:
 
 - `=`, wenn die Kugel sich balanciert hat.
 - `:`, sonst.
@@ -26,4 +26,4 @@ Ein *Befehl* ist genau sieben Zeichen lang und hat die folgende Syntax:
 [x-coord],[y-coord]
 ```
 
-`[x-coord]` und `[y-coord]` sind dreistellige Zahlen zwischen `025` und `555`, die die Koordinaten des Zielpunkts beschreiben, den die Kugel ansteuern soll. Der Befehl wird genau dann vom Microcontroller angenommen, wenn die Kugel balanciert ist.
+Der Befehl wird genau dann vom Microcontroller angenommen, wenn die Kugel balanciert ist.
