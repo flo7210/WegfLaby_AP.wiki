@@ -12,7 +12,7 @@ Ein *Befehl* ist genau sieben Zeichen lang und hat die folgende Syntax:
 [x-coord],[y-coord]
 ```
 
-`[x-coord]` und `[y-coord]` sind dreistellige Zahlen zwischen `025` und `555`, die die Koordinaten des Zielpunkts beschreiben, den die Kugel erreichen soll.
+`[x-coord]` und `[y-coord]` sind dreistellige Zahlen zwischen `025` und `555`, die die Koordinaten des Zielpunkts beschreiben, den die Kugel ansteuern soll.
 
 Antwort
 -------
