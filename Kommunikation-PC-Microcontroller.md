@@ -22,7 +22,7 @@ Antwort
 Befehle
 -------
 
-Ein *Befehl* ist genau sieben Zeichen lang und hat die folgende Syntax:
+Ein *Befehl* ist genau sieben Zeichen lang und hat die folgende Form:
 
 ```
 [x-coord],[y-coord]
