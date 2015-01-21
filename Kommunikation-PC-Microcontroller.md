@@ -1,7 +1,7 @@
 Kommunikationsmodell
 --------------------
  
-Das Protokoll ist asymmetrisch und umfasst zwei Teilnehmer, nämlich den Microcontroller und den PC. Wir nehmen an, dass der Kommunikationskanal frei von Fehlern ist. Der PC übergibt die *Befehle* und der Microcontroller gibt *Antworten*.
+Das Protokoll ist asymmetrisch und umfasst zwei Teilnehmer, nämlich den Microcontroller und die `Balancer` Klasse. Wir nehmen an, dass der Kommunikationskanal frei von Fehlern ist. `Balancer` übergibt die *Befehle* und der Microcontroller gibt *Antworten*.
 
 Antwort
 -------
