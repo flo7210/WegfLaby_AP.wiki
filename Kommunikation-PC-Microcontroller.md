@@ -6,7 +6,7 @@ Das Protokoll ist asymmetrisch und umfasst zwei Teilnehmer, nämlich den Microco
 Antwort
 -------
 
-*Antworten* bestehen aus genau acht Zeichen. Der Microcontroller wird beim Balancieren der Kugel kontinuierlich die aktuelle Position der Kugel als Antwort der folgenden Form geben:
+*Antworten* bestehen aus genau acht Zeichen. Der Microcontroller wird beim Balancieren der Kugel maximal 60 mal pro Sekunde die aktuelle Position der Kugel als Antwort der folgenden Form geben:
 
 ```
 [sign][x-coord],[y-coord]
@@ -17,7 +17,7 @@ Antwort
 - `=`, wenn die Kugel sich balanciert hat.
 - `:`, sonst.
 
-**Bemerkung:** Hat sich die Kugel balanciert, so muss die Kugel nicht notwendigerweise am Zielpunkt sein.
+**Bemerkung:** Hat sich die Kugel balanciert, so muss die Kugel nicht notwendigerweise am Zielpunkt sein. Ungültige Kugelkoordinaten, d.h. Koordinaten, die stark von den vorherigen abweichen, werden nicht zurückgegeben.
 
 Befehle
 -------
