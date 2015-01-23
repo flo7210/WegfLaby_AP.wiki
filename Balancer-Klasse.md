@@ -1,6 +1,6 @@
-Die Schnittstelle zwischen dem Balancierer und Python. Implementiert das [[Kommunikationsprotokoll]].
-
 ## Klasse `balancer.Balancer`
+
+Die Schnittstelle zwischen dem Balancierer und Python. Implementiert das [[Kommunikationsprotokoll]].
 
 ### Konstruktor `__init__(serial, width = 580, height = 580)`
 
