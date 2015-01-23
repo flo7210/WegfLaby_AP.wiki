@@ -1,6 +1,6 @@
-## Klasse `balancer.Balancer`
-
 Die Schnittstelle zwischen dem Balancierer und Python. Implementiert das [[Kommunikationsprotokoll]].
+
+## Klasse `balancer.Balancer`
 
 ### `__init__(serial, width = 580, height = 580)`
 
@@ -36,12 +36,16 @@ Die Breite des Touchscreens.
 Die Höhe des Touchscreens.
 #### `command_queue`:
 Eine Liste von Befehlen, die nacheinander versendet wird. Ein Befehl wird in einem Tupel `(t, u)` bestehend aus zwei `int`s gespeichert, wobei `t` die x-Koordinate und `u` die y-Koordinate bezeichnen.
+
+```python
+command = (25, 100)    # entspricht dem Befehl "025,100"
+```
 #### `response_handler`:
 Eine Funktion, die ausgeführt wird, wann immer `Balancer` eine Antwort vom Balancierer bekommt. Die Funktion soll der Form `response_handler(command, response)` sein, wobei `command = (t, u)` der aktuelle Befehl und `response = (balanced, t, u)` die Antwort ist, bestehend aus einem `bool balanced` und zwei `int`s.
 
 ```python
-response = (True, 25, 100)    # entspricht die Antwort "=025,100"
-response = (False, 290, 290)  # entspricht die Antwort ":290,290"
+response = (True, 25, 100)    # entspricht der Antwort "=025,100"
+response = (False, 290, 290)  # entspricht der Antwort ":290,290"
 ```
 #### `balance_handler`:
 Eine Funktion, die ausgeführt wird, wann immer die Kugel sich balanciert hat. Die Funktion soll der Form `balance_handler(command, response, destination_reached)` sein, wobei `command` und `response` wie in `response_handler` definiert ist und `destination_reached` ein `bool` ist, der angibt, ob die Kugel `destination` schon erreicht hat oder nicht.
