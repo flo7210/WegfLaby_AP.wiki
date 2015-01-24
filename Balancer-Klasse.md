@@ -35,7 +35,7 @@ Die Breite des Touchscreens.
 #### `height`:
 Die Höhe des Touchscreens.
 #### `command_queue`:
-Eine Liste von Befehlen, die nacheinander versendet wird. Ein Befehl wird in einem Tupel `(t, u)` bestehend aus zwei `int`s gespeichert, wobei `t` die x-Koordinate und `u` die y-Koordinate bezeichnen.
+Eine Liste von Befehlen, die nacheinander versendet werden. Ein Befehl wird in einem Tupel `(t, u)` bestehend aus zwei `int`s gespeichert, wobei `t` die x-Koordinate und `u` die y-Koordinate bezeichnen.
 
 ```python
 command = (25, 100)    # entspricht dem Befehl "025,100"
