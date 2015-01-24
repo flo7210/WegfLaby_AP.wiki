@@ -32,15 +32,17 @@ with Balancer(serial.Serial(0)) as balancer:
 #### `serial`:
 Die `serial.Serial` Klasse, die im Konstruktor übergeben wurde. 
 #### `width`:
-Die Breite des Touchscreens.
+Die Breite des Touchscreens. *Standard:* 580
 #### `height`:
-Die Höhe des Touchscreens.
+Die Höhe des Touchscreens. *Standard:* 580
 #### `command_queue`:
 Eine Liste von Befehlen, die nacheinander bei der Ausführung von `start_listening()` versendet werden. Ein Befehl wird in einem Tupel `(t, u)` bestehend aus zwei `int`s gespeichert, wobei `t` die x-Koordinate und `u` die y-Koordinate bezeichnen.
 
 ```python
 command = (25, 100)    # entspricht dem Befehl "025,100"
 ```
+
+*Standard:* `[]`
 #### `response_handler`:
 Eine Funktion, die ausgeführt wird, wann immer `start_listening()` ausgeführt wird und `Balancer` eine Antwort vom Balancierer bekommt. Die Funktion soll der Form `response_handler(command, response)` sein, wobei `command = (t, u)` der aktuelle Befehl und `response = (balanced, t, u)` die Antwort ist, bestehend aus einem `bool balanced` und zwei `int`s.
 
@@ -50,6 +52,10 @@ response = (False, 290, 290)  # entspricht der Antwort ":290,290"
 ```
 #### `balance_handler`:
 Eine Funktion, die ausgeführt wird, wann immer `start_listening()` ausgeführt wird und die Kugel sich balanciert hat. Die Funktion soll der Form `balance_handler(command, response, destination_reached)` sein, wobei `command` und `response` wie in `response_handler` definiert ist und `destination_reached` ein `bool` ist, der angibt, ob die Kugel `destination` schon erreicht hat oder nicht.
+#### `destination_reached`
+Eine Funktion der Form `destination_reached(dest, coord)` die ein `bool` zurückgibt, das bestimmt, ob der angegebene Koordinatenpunkt `coord` die Zielkoordinate `dest` erreicht hat, oder nicht.
+
+*Standard:* `lambda dest, coord: self.distance(dest, coord) < 15`
 
 ### Funktion `add_command(t, u)`
 
