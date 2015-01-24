@@ -1,4 +1,5 @@
-## Klasse `balancer.Balancer`
+Klasse `balancer.Balancer`
+--------------------------
 
 Die Schnittstelle zwischen dem Balancierer und Python. Implementiert das [Kommunikationsprotokoll](Kommunikationsprotokoll).
 
