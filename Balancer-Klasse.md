@@ -80,6 +80,12 @@ with Balancer(Serial(0)) as balancer:
 
 Berechnet die Tschebyschew-Distanz, die von der Maximumsnorm induzierte Metrik, zwischen den angegebenen Punkten und gibt diese als `int` zurück.
 
+#### Argumente
+##### `coord1`:
+Ein Tupel `(t, u)` aus zwei `int`.
+##### `coord2`:
+Ein Tupel `(t, u)` aus zwei `int`.
+
 #### Beispiel
 
 ```python
