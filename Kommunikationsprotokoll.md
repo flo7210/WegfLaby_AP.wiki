@@ -1,5 +1,3 @@
-Kommunikationsprotokoll
-=======================
 Modell
 ------
  
