@@ -51,7 +51,7 @@ response = (True, 25, 100)    # entspricht der Antwort "=025,100"
 response = (False, 290, 290)  # entspricht der Antwort ":290,290"
 ```
 #### `balance_handler`:
-Eine Funktion, die ausgeführt wird, wann immer `start_listening()` ausgeführt wird und die Kugel sich balanciert hat. Die Funktion soll der Form `balance_handler(command, response, destination_reached)` sein, wobei `command` und `response` wie in `response_handler` definiert ist und `destination_reached` ein `bool` ist, der angibt, ob die Kugel `destination` schon erreicht hat oder nicht.
+Eine Funktion, die ausgeführt wird, wann immer `start_listening()` ausgeführt wird und die Kugel sich balanciert hat. Die Funktion soll der Form `balance_handler(command, response, destination_reached)` sein, wobei `command` und `response` wie in `response_handler` definiert ist und `destination_reached` ein `bool` ist, der angibt, ob die Kugel `destination` schon erreicht hat oder nicht, siehe `destination_reached` Eigenschaft.
 #### `destination_reached`
 Eine Funktion der Form `destination_reached(dest, coord)` die ein `bool` zurückgibt, das bestimmt, ob der angegebene Koordinatenpunkt `coord` die Zielkoordinate `dest` erreicht hat, oder nicht.
 
