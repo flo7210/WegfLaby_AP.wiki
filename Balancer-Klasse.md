@@ -4,7 +4,7 @@ Die Schnittstelle zwischen dem Balancierer und Python. Implementiert das [[Kommu
 
 ### `__init__(serial, width = 580, height = 580)`
 
-Instantiiert eine neue Balancer Klasse.
+Erstellt eine neue Instanz der Balancer Klasse.
 
 #### Argumente
 ##### `serial`:
