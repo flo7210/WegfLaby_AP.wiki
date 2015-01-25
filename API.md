@@ -83,16 +83,41 @@ Führt eine Breitensuche aus und gibt den kürzesten Pfad vom Punkt `start` nach
 
 ### `get_neighbors(x, y)`
 
-Gibt eine Liste von Punkten auf dem Graphen zurück, die genau Manhattan-Distanz `1` vom Punkt `(x, y)` entfernt sind. Ist `(x, y)` nicht auf dem Graph, so wird eine leere Liste zurückgegeben.
+Gibt eine Liste von allen Punkten auf dem Graphen zurück, die genau Manhattan-Distanz `1` vom Punkt `(x, y)` entfernt sind. Ist `(x, y)` nicht auf dem Graph, so wird eine leere Liste zurückgegeben.
 
 ### `get_reachables(x, y)`
 
-Gibt eine Liste von Punkten `v` in `get_neighbors(x, y)` zurück, die eine Kante nach `(x, y)` haben.
+Gibt eine Liste von allen Punkten `v` in `get_neighbors(x, y)` zurück, die eine Kante nach `(x, y)` haben.
 
 ### `get_skippables(path)`
+
+Gibt eine Liste von allen Indizes `i` zurück, so dass `[path[i - 1], path[i], path[i + 1]]` eine gerade Strecke bildet.
+
 #### Argumente
 ##### `path`:
 Eine Liste von Punkten.
+
+#### Beispiel
+```python
+path = [(1, 1), (1, 2), (1, 3), (2, 3), (3, 3), (4, 3), (5, 3)]
+m = Maze(5, 3)
+m.add_path(path)
+skippables = m.get_skippables(path)
+
+print skippables
+print m.print_path([], [path[i] for i in skippables])
+
+# Output:
+#
+# [1, 3, 4, 5]
+# +--+--+--+--+--+
+# |  |  |  |  |  |
+# +  +--+--+--+--+
+# | #|  |  |  |  |
+# +  +--+--+--+--+
+# |    #  #  #   |
+# +--+--+--+--+--+
+```
 
 ### `has_vertex(x, y)`
 
