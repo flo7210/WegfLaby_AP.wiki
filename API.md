@@ -8,9 +8,29 @@ Eine abstrakte Darstellung eines Labyrinths als rechteckiger Graph.
 Erstellt eine neue Instanz der Maze Klasse.
 
 #### Argumente
-##### `width`:
+Siehe Eigenschaften.
+
+#### Beispiel
+```python
+m = Maze(5, 3)
+m.add_edge((1, 1), (1, 2))
+print m
+
+# Output:
+#
+# +--+--+--+--+--+
+# |  |  |  |  |  |
+# +  +--+--+--+--+
+# |  |  |  |  |  |
+# +--+--+--+--+--+
+# |  |  |  |  |  |
+# +--+--+--+--+--+
+```
+
+### Eigenschaften
+#### `width`:
 Die Breite des Labyrinths
-##### `height`:
+#### `height`:
 Die Höhe des Labyrinths
 
 Klasse `balancer.Balancer`
