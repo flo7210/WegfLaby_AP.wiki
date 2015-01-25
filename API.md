@@ -1,5 +1,5 @@
-`maze.Maze`
------------
+`class maze.Maze`
+-----------------
 
 Eine abstrakte Darstellung eines Labyrinths als rechteckiger, einfacher Graph.
 
@@ -126,8 +126,8 @@ print m.print_path([(1, 1), (1, 2), (2, 2), (3, 2)], [(5, 1)])
 # +--+--+--+--+--+
 ```
 
-`balancer.Balancer`
--------------------
+`class balancer.Balancer`
+-------------------------
 
 Die Schnittstelle zwischen dem Balancierer und Python. Implementiert das [Kommunikationsprotokoll](Kommunikationsprotokoll).
 
