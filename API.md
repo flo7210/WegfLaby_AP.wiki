@@ -1,5 +1,5 @@
-Klasse `maze.Maze`
-------------------
+`maze.Maze`
+-----------
 
 Eine abstrakte Darstellung eines Labyrinths als rechteckiger, einfacher Graph.
 
@@ -32,7 +32,7 @@ Die Breite des Labyrinths
 #### `height`:
 Die Höhe des Labyrinths
 
-### Funktion `add_edge(v1, v2)`
+### `add_edge(v1, v2)`
 
 Fügt eine Kante zwischen den Punkten `v1` und `v2`, wobei ein Punkt ein Tupel aus zwei `int` zwischen `1` und `width` bzw. `height` ist. Liegen `v1` oder `v2` nicht auf dem Graph, oder liegen `v1` und `v2` nicht nebeneinander, so wird der Befehl ignoriert.
 
@@ -53,7 +53,7 @@ print m
 # +--+--+--+--+--+
 ```
 
-### Funktion `add_path(path)`
+### `add_path(path)`
 Fügt Kanten entlang des Pfades `path`.
 
 #### Argumente
@@ -77,19 +77,19 @@ print m
 # +--+--+--+--+--+
 ```
 
-### Funktion `bfs(start, end)`
+### `bfs(start, end)`
 
 Führt eine Breitensuche aus und gibt den kürzesten Pfad vom Punkt `start` nach `end` zurück. Ist `end` von `start` aus nicht erreichbar, so wird eine leere Liste zurückgegeben.
 
-### Funktion `get_neighbors(x, y)`
+### `get_neighbors(x, y)`
 
 Gibt eine Liste von Punkten auf dem Graphen zurück, die genau Manhattan-Distanz `1` vom Punkt `(x, y)` entfernt sind. Ist `(x, y)` nicht auf dem Graph, so wird eine leere Liste zurückgegeben.
 
-### Funktion `get_reachables(x, y)`
+### `get_reachables(x, y)`
 
 Gibt eine Liste von Punkten `v` in `get_neighbors(x, y)` zurück, die eine Kante nach `(x, y)` haben.
 
-### Funktion `get_skippables(path)`
+### `get_skippables(path)`
 #### Argumente
 ##### `path`:
 Eine Liste von Punkten.
@@ -126,8 +126,8 @@ print m.print_path([(1, 1), (1, 2), (2, 2), (3, 2)], [(5, 1)])
 # +--+--+--+--+--+
 ```
 
-Klasse `balancer.Balancer`
---------------------------
+`balancer.Balancer`
+-------------------
 
 Die Schnittstelle zwischen dem Balancierer und Python. Implementiert das [Kommunikationsprotokoll](Kommunikationsprotokoll).
 
@@ -185,7 +185,7 @@ Eine Funktion der Form `destination_reached(dest, coord)` die ein `bool` zurück
 
 *Standard:* `lambda dest, coord: self.distance(dest, coord) < 15`
 
-### Funktion `add_command(t, u)`
+### `add_command(t, u)`
 
 Fügt ein Befehl der Form `(t, u)` zur `command_queue` hinzu.
 
@@ -195,7 +195,7 @@ Ein `int` zwischen `0` und `width`. Die x-Koordinate des Zielpunkts auf dem Touc
 ##### `u`:
 Ein `int` zwischen `0` und `height`. Die y-Koordinate des Zielpunkts auf dem Touchscreen, die die Kugel ansteuern soll.
 
-### Funktion `start_listening()`
+### `start_listening()`
 
 Verarbeitet die Befehle in `command_queue` und ruft `response_handler` bzw. `balance_handler` in den passenden Situationen auf.
 
@@ -212,7 +212,7 @@ with Balancer(Serial(0)) as balancer:
     balancer.start_listening()
 ```
 
-### Funktion `distance(coord1, coord2)`
+### `distance(coord1, coord2)`
 
 Berechnet die Tschebyschew-Distanz, die von der Maximumsnorm induzierte Metrik, zwischen den angegebenen Punkten und gibt diese als `int` zurück.
 
