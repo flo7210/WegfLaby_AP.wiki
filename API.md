@@ -1,7 +1,7 @@
 Klasse `maze.Maze`
 ------------------
 
-Eine abstrakte Darstellung eines Labyrinths als rechteckiger Graph.
+Eine abstrakte Darstellung eines Labyrinths als rechteckiger, einfacher Graph.
 
 ### `__init__(width, height)`
 
@@ -9,6 +9,32 @@ Erstellt eine neue Instanz der Maze Klasse.
 
 #### Argumente
 Siehe Eigenschaften.
+
+#### Beispiel
+```python
+m = Maze(5, 3)
+print m
+
+# Output:
+#
+# +--+--+--+--+--+
+# |  |  |  |  |  |
+# +--+--+--+--+--+
+# |  |  |  |  |  |
+# +--+--+--+--+--+
+# |  |  |  |  |  |
+# +--+--+--+--+--+
+```
+
+### Eigenschaften
+#### `width`:
+Die Breite des Labyrinths
+#### `height`:
+Die Höhe des Labyrinths
+
+### Funktion `add_edge(v1, v2)`
+
+Fügt eine Kante zwischen den Punkten `v1` und `v2`, wobei ein Punkt ein Tupel aus zwei `int` zwischen `1` und `width` bzw. `height` ist. Liegen `v1` oder `v2` nicht auf dem Graph, oder liegen `v1` und `v2` nicht nebeneinander, so wird der Befehl ignoriert.
 
 #### Beispiel
 ```python
@@ -27,11 +53,78 @@ print m
 # +--+--+--+--+--+
 ```
 
-### Eigenschaften
-#### `width`:
-Die Breite des Labyrinths
-#### `height`:
-Die Höhe des Labyrinths
+### Funktion `add_path(path)`
+Fügt Kanten entlang des Pfades `path`.
+
+#### Argumente
+##### `path`:
+Eine Liste von Punkten.
+
+#### Beispiel
+```python
+m = Maze(5, 3)
+m.add_path([(1, 1), (1, 2), (2, 2), (3, 2), (5, 3), (5, 2)])
+print m
+
+# Output:
+#
+# +--+--+--+--+--+
+# |  |  |  |  |  |
+# +  +--+--+--+--+
+# |        |  |  |
+# +--+--+--+--+  +
+# |  |  |  |  |  |
+# +--+--+--+--+--+
+```
+
+### Funktion `bfs(start, end)`
+
+Führt eine Breitensuche aus und gibt den kürzesten Pfad vom Punkt `start` nach `end` zurück. Ist `end` von `start` aus nicht erreichbar, so wird eine leere Liste zurückgegeben.
+
+### Funktion `get_neighbors(x, y)`
+
+Gibt eine Liste von Punkten auf dem Graphen zurück, die genau Manhattan-Distanz `1` vom Punkt `(x, y)` entfernt sind. Ist `(x, y)` nicht auf dem Graph, so wird eine leere Liste zurückgegeben.
+
+### Funktion `get_reachables(x, y)`
+
+Gibt eine Liste von Punkten `v` in `get_neighbors(x, y)` zurück, die eine Kante nach `(x, y)` haben.
+
+### Funktion `get_skippables(path)`
+#### Argumente
+##### `path`:
+Eine Liste von Punkten.
+
+### Funktion `has_vertex(x, y)`
+
+Gibt ein `bool` zurück, ob sich der Punkt `(x, y)` auf dem Graph befindet, oder nicht.
+
+### Funktion `print_path(path, marks = [])`
+
+Gibt ein `string` zurück, das das Labyrinth und den angegebenen Pfad `path` repräsentiert.
+
+#### Argumente
+##### `path`:
+Eine Liste von Punkten. Punkte in der Liste werden mit einem `x` markiert. Der letzte Punkt wird mit einem `(X` markiert.
+##### `marks`:
+Eine Liste von Punkten. Punkte in der Liste werden mit einem `#` markiert.
+
+#### Beispiel
+
+```python
+m = Maze(5, 3)
+m.add_path([(1, 1), (1, 2), (2, 2), (3, 2), (5, 3), (5, 2)])
+print m.print_path([(1, 1), (1, 2), (2, 2), (3, 2)], [(5, 1)])
+
+# Output:
+#
+# +--+--+--+--+--+
+# | x|  |  |  | #|
+# +  +--+--+--+--+
+# | x  x (X|  |  |
+# +--+--+--+--+  +
+# |  |  |  |  |  |
+# +--+--+--+--+--+
+```
 
 Klasse `balancer.Balancer`
 --------------------------
