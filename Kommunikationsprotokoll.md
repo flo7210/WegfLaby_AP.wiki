@@ -1,10 +1,10 @@
-Modell
-------
+Kommunikationsprotokoll
+-----------------------
+### Modell
  
 Das Protokoll ist asymmetrisch und umfasst zwei Teilnehmer, nämlich den Microcontroller und die [Balancer Klasse](API). Wir nehmen an, dass der Kommunikationskanal frei von Fehlern ist. `Balancer` übergibt die *Befehle* und der Microcontroller gibt *Antworten*.
 
-Antwort
--------
+### Antwort
 
 *Antworten* bestehen aus genau acht Zeichen. Der Microcontroller wird beim Balancieren der Kugel maximal 60 mal pro Sekunde die aktuelle Position der Kugel als Antwort der folgenden Form geben:
 
@@ -19,8 +19,7 @@ Antwort
 
 **Bemerkung:** Hat sich die Kugel balanciert, so muss die Kugel nicht notwendigerweise am Zielpunkt sein. Ungültige Kugelkoordinaten, d.h. Koordinaten, die stark von den vorherigen abweichen, werden nicht zurückgegeben.
 
-Befehle
--------
+### Befehle
 
 Ein *Befehl* ist genau sieben Zeichen lang und hat die folgende Form:
 
