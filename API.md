@@ -1,6 +1,18 @@
 Klasse `maze.Maze`
 ------------------
 
+Eine abstrakte Darstellung eines Labyrinths als rechteckiger Graph.
+
+### `__init__(width, height)`
+
+Erstellt eine neue Instanz der Maze Klasse.
+
+#### Argumente
+##### `width`:
+Die Breite des Labyrinths
+##### `height`:
+Die Höhe des Labyrinths
+
 Klasse `balancer.Balancer`
 --------------------------
 
