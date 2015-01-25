@@ -1,3 +1,6 @@
+Klasse `maze.Maze`
+------------------
+
 Klasse `balancer.Balancer`
 --------------------------
 
