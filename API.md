@@ -94,11 +94,11 @@ Gibt eine Liste von Punkten `v` in `get_neighbors(x, y)` zurück, die eine Kante
 ##### `path`:
 Eine Liste von Punkten.
 
-### Funktion `has_vertex(x, y)`
+### `has_vertex(x, y)`
 
 Gibt ein `bool` zurück, ob sich der Punkt `(x, y)` auf dem Graph befindet, oder nicht.
 
-### Funktion `print_path(path, marks = [])`
+### `print_path(path, marks = [])`
 
 Gibt ein `string` zurück, das das Labyrinth und den angegebenen Pfad `path` repräsentiert.
 
