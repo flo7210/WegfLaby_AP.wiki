@@ -104,9 +104,9 @@ Gibt ein `string` zurück, das das Labyrinth und den angegebenen Pfad `path` rep
 
 #### Argumente
 ##### `path`:
-Eine Liste von Punkten. Punkte in der Liste werden mit einem `x` markiert. Der letzte Punkt wird mit einem `(X` markiert.
+Eine Liste von Punkten. Punkte in `path` werden mit einem `x` markiert. Der letzte Punkt wird mit einem `(X` markiert.
 ##### `marks`:
-Eine Liste von Punkten. Punkte in der Liste werden mit einem `#` markiert.
+Eine Liste von Punkten. Punkte in `marks` werden mit einem `#` markiert.
 
 #### Beispiel
 
