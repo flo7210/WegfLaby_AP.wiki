@@ -4,7 +4,7 @@ Kommunikationsprotokoll
  
 Das Protokoll ist asymmetrisch und umfasst zwei Teilnehmer, nämlich den Microcontroller und die [Balancer Klasse](API). Wir nehmen an, dass der Kommunikationskanal frei von Fehlern ist. `Balancer` übergibt die *Befehle* und der Microcontroller gibt *Antworten*.
 
-### Antwort
+### Antworten
 
 *Antworten* bestehen aus genau acht Zeichen. Der Microcontroller wird beim Balancieren der Kugel maximal 60 mal pro Sekunde die aktuelle Position der Kugel als Antwort der folgenden Form geben:
 
@@ -18,6 +18,8 @@ Das Protokoll ist asymmetrisch und umfasst zwei Teilnehmer, nämlich den Microco
 - `:`, sonst.
 
 **Bemerkung:** Hat sich die Kugel balanciert, so muss die Kugel nicht notwendigerweise am Zielpunkt sein. Ungültige Kugelkoordinaten, d.h. Koordinaten, die stark von den vorherigen abweichen, werden nicht zurückgegeben.
+
+### Kommentare
 
 Kommentare können in den Antwortenstream eingebunden werden. Taucht das Zeichen `#` auf, so werden dieses und die sieben Zeichen danach von der Interpretation ausgeschlossen.
 
