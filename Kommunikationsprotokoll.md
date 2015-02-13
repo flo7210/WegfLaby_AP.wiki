@@ -29,6 +29,6 @@ Ein *Befehl* ist genau acht Zeichen lang und hat die folgende Form:
 
 `[x-coord]` und `[y-coord]` entsprechen die Koordinaten, die die Kugel ansteuern soll. `[sign]` ist von der folgenden Form:
 - `!`, wenn die Servomotoren des Touchscreens zurückgesetzt werden sollen.
-- ` `, sonst.
+- `.`, sonst.
 
 Der Befehl wird nur dann vom Microcontroller angenommen, wenn die Kugel balanciert ist.
