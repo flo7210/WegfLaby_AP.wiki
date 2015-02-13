@@ -190,10 +190,11 @@ Die Breite des Touchscreens. *Standard:* 580
 Die Höhe des Touchscreens. *Standard:* 580
 
 ### `command_queue`:
-Eine Liste von Befehlen, die nacheinander bei der Ausführung von `start_listening()` versendet werden. Ein Befehl wird in einem Tupel `(t, u)` bestehend aus zwei `int`s gespeichert, wobei `t` die x-Koordinate und `u` die y-Koordinate bezeichnen.
+Eine Liste von Befehlen, die nacheinander bei der Ausführung von `start_listening()` versendet werden. Ein Befehl wird in einem Tupel `(t, u, force_reset)` bestehend aus zwei `int` und einem `bool` gespeichert, wobei `t` die x-Koordinate und `u` die y-Koordinate bezeichnen. `force_reset` gibt an, ob die Servomotoren auf den Anfangswerten zurückgesetzt werden soll.
 
 ```python
-command = (25, 100)    # entspricht dem Befehl "025,100"
+command = (25, 100, False)    # entspricht dem Befehl ".025,100"
+command = (290, 290, True)    # entspricht dem Befehl "!290,290"
 ```
 
 *Standard:* `[]`
@@ -214,14 +215,16 @@ Eine Funktion der Form `destination_reached(dest, coord)` die ein `bool` zurück
 
 *Standard:* `lambda dest, coord: self.distance(dest, coord) < 15`
 
-### `add_command(t, u)`
-Fügt ein Befehl der Form `(t, u)` zur `command_queue` hinzu.
+### `add_command(t, u, force_reset = False)`
+Fügt ein Befehl der Form `(t, u, force_reset)` zur `command_queue` hinzu.
 
 #### Argumente
 ##### `t`:
 Ein `int` zwischen `0` und `width`. Die x-Koordinate des Zielpunkts auf dem Touchscreen, die die Kugel ansteuern soll.
 ##### `u`:
 Ein `int` zwischen `0` und `height`. Die y-Koordinate des Zielpunkts auf dem Touchscreen, die die Kugel ansteuern soll.
+##### `force_reset`:
+Ein `bool`, der angibt, ob die Servomotoren auf ihre Anfangswerten zurückgesetzt werden soll.
 
 ### `start_listening()`
 Verarbeitet die Befehle in `command_queue` und ruft `response_handler` bzw. `balance_handler` in den passenden Situationen auf.
