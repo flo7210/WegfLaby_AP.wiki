@@ -190,11 +190,11 @@ Die Breite des Touchscreens. *Standard:* 580
 Die Höhe des Touchscreens. *Standard:* 580
 
 ### `command_queue`:
-Eine Liste von Befehlen, die nacheinander bei der Ausführung von `start_listening()` versendet werden. Ein Befehl wird in einem Tupel `(t, u, force_reset)` bestehend aus zwei `int` und einem `bool` gespeichert, wobei `t` die x-Koordinate und `u` die y-Koordinate bezeichnen. `force_reset` gibt an, ob die Servomotoren auf den Anfangswerten zurückgesetzt werden soll.
+Eine Liste von Befehlen, die nacheinander bei der Ausführung von `start_listening()` versendet werden. Ein Befehl wird in einem Tupel `(force_reset, t, u)` gespeichert, bestehend aus einem `bool` und zwei `int`, wobei `t` die x-Koordinate und `u` die y-Koordinate bezeichnen. `force_reset` gibt an, ob die Servomotoren auf den Anfangswerten zurückgesetzt werden soll.
 
 ```python
-command = (25, 100, False)    # entspricht dem Befehl ".025,100"
-command = (290, 290, True)    # entspricht dem Befehl "!290,290"
+command = (False, 25, 100)    # entspricht dem Befehl ".025,100"
+command = (True, 290, 290)    # entspricht dem Befehl "!290,290"
 ```
 
 *Standard:* `[]`
@@ -216,7 +216,7 @@ Eine Funktion der Form `destination_reached(dest, coord)` die ein `bool` zurück
 *Standard:* `lambda dest, coord: self.distance(dest, coord) < 15`
 
 ### `add_command(t, u, force_reset = False)`
-Fügt ein Befehl der Form `(t, u, force_reset)` zur `command_queue` hinzu.
+Fügt ein Befehl der Form `(force_reset, t, u)` zur `command_queue` hinzu.
 
 #### Argumente
 ##### `t`:
