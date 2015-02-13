@@ -19,7 +19,7 @@ Das Protokoll ist asymmetrisch und umfasst zwei Teilnehmer, nämlich den Microco
 
 **Bemerkung:** Hat sich die Kugel balanciert, so muss die Kugel nicht notwendigerweise am Zielpunkt sein. Ungültige Kugelkoordinaten, d.h. Koordinaten, die stark von den vorherigen abweichen, werden nicht zurückgegeben.
 
-Kommentare können in den Antwortenstream eingebunden werden. Taucht das Zeichen `#` auf, so werden dieses und die sieben Zeichen danach von der Interpretation ausgeschlossen werden.
+Kommentare können in den Antwortenstream eingebunden werden. Taucht das Zeichen `#` auf, so werden dieses und die sieben Zeichen danach von der Interpretation ausgeschlossen.
 
 ### Befehle
 
