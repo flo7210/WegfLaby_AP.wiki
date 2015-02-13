@@ -122,6 +122,10 @@ print m.print_path([], [path[i] for i in skippables])
 
 Gibt ein `bool` zurück, ob sich der Punkt `(x, y)` auf dem Graph befindet, oder nicht.
 
+### `has_edge(v1, v2)`
+
+Gibt ein `bool` zurück, ob die Punkte `v1` und `v2` mit einer Kante verbunden sind, oder nicht.
+
 ### `print_path(path, marks = [])`
 
 Gibt ein `string` zurück, das das Labyrinth und den angegebenen Pfad `path` repräsentiert.
