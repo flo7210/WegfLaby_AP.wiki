@@ -24,7 +24,11 @@ Das Protokoll ist asymmetrisch und umfasst zwei Teilnehmer, nämlich den Microco
 Ein *Befehl* ist genau sieben Zeichen lang und hat die folgende Form:
 
 ```
-[x-coord],[y-coord]
+[sign][x-coord],[y-coord]
 ```
 
-`[x-coord]` und `[y-coord]` entsprechen die Koordinaten, die die Kugel ansteuern soll. Der Befehl wird nur dann vom Microcontroller angenommen, wenn die Kugel balanciert ist.
+`[x-coord]` und `[y-coord]` entsprechen die Koordinaten, die die Kugel ansteuern soll. `[sign]` ist von der folgenden Form:
+- `!`, wenn die Servomotoren des Touchscreens zurückgesetzt werden sollen.
+- ``, sonst.
+
+Der Befehl wird nur dann vom Microcontroller angenommen, wenn die Kugel balanciert ist.
