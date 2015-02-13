@@ -224,7 +224,7 @@ Ein `int` zwischen `0` und `width`. Die x-Koordinate des Zielpunkts auf dem Touc
 ##### `u`:
 Ein `int` zwischen `0` und `height`. Die y-Koordinate des Zielpunkts auf dem Touchscreen, die die Kugel ansteuern soll.
 ##### `force_reset`:
-Ein `bool`, der angibt, ob die Servomotoren auf ihre Anfangswerten zurückgesetzt werden soll.
+Ein `bool`, der angibt, ob die Servomotoren auf ihre Anfangswerten zurückgesetzt werden soll oder nicht.
 
 ### `start_listening()`
 Verarbeitet die Befehle in `command_queue` und ruft `response_handler` bzw. `balance_handler` in den passenden Situationen auf.
