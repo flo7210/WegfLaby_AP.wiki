@@ -25,7 +25,7 @@ Kommentare können in den Antwortenstream eingebunden werden. Taucht das Zeichen
 
 ### Befehle
 
-Ein *Befehl* ist genau acht Zeichen lang und hat die folgende Form:
+Ist die Kugel balanciert, so wird der Microcontroller auf ein Befehl warten. Ein *Befehl* ist genau acht Zeichen lang und hat die folgende Form:
 
 ```
 [sign][x-coord],[y-coord]
@@ -35,4 +35,4 @@ Ein *Befehl* ist genau acht Zeichen lang und hat die folgende Form:
 - `!`, wenn die Servomotoren des Touchscreens auf den Anfangswerten zurückgesetzt werden sollen.
 - `.`, sonst.
 
-Der Befehl wird nur dann vom Microcontroller angenommen, wenn die Kugel balanciert ist.
+**Bemerkung:** Der Befehl wird nur dann vom Microcontroller angenommen, wenn die Kugel balanciert ist.
