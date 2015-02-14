@@ -35,4 +35,4 @@ Ist die Kugel balanciert, so wird der Microcontroller auf ein Befehl warten. Ein
 - `!`, wenn die Servomotoren des Touchscreens auf den Anfangswerten zurückgesetzt werden sollen.
 - `.`, sonst.
 
-**Bemerkung:** Der Befehl wird nur dann vom Microcontroller angenommen, wenn die Kugel balanciert ist.
+**Bemerkung:** Der Befehl wird nur dann vom Microcontroller angenommen, wenn die Kugel balanciert ist. Befehle können keine Kommentare sein.
