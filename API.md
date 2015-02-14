@@ -240,7 +240,7 @@ Verarbeitet die Befehle in `command_queue` und ruft `response_handler` bzw. `bal
 #### Beispiel
 ```python
 with Balancer(Serial(0)) as balancer:
-    def balance_handler(command, response, destination_reached):
+    def balance_handler(destination, response, destination_reached):
         if destination_reached: return
         balancer.add_command(290, 290)
 
