@@ -159,7 +159,7 @@ print m.print_path([(1, 1), (1, 2), (2, 2), (3, 2)], [(5, 1)])
 
 Die Schnittstelle zwischen dem Balancierer und Python. Implementiert das [Kommunikationsprotokoll](Kommunikationsprotokoll).
 
-### `__init__(serial, width = 580, height = 580)`
+### `__init__(serial, width = 580, height = 580, padding = 25)`
 
 Erstellt eine neue Instanz der Balancer Klasse.
 
@@ -170,6 +170,8 @@ Eine `serial.Serial` Klasse, die der Kommunikation dient.
 Die Breite des Touchscreens.
 ##### `height`:
 Die Höhe des Touchscreens.
+##### `padding`:
+Der Abstand vom Rand, der nicht ansteuerbar ist.
 
 #### Beispiel
 
@@ -192,6 +194,9 @@ Die Breite des Touchscreens. *Standard:* 580
 
 ### `height`:
 Die Höhe des Touchscreens. *Standard:* 580
+
+### `padding`:
+Der Abstand vom Rand, der nicht ansteuerbar ist. *Standard:* 25
 
 ### `command_queue`:
 Eine Liste von Befehlen, die nacheinander bei der Ausführung von `start_listening()` versendet werden. Ein Befehl wird in einem Tupel `(force_reset, t, u)` gespeichert, bestehend aus einem `bool` und zwei `int`, wobei `t` die x-Koordinate und `u` die y-Koordinate bezeichnen. `force_reset` gibt an, ob die Servomotoren auf den Anfangswerten zurückgesetzt werden soll.
