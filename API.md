@@ -136,6 +136,10 @@ Eine Liste von Punkten. Punkte in `path` werden mit einem `x` markiert. Der letz
 ##### `marks`:
 Eine Liste von Punkten. Punkte in `marks` werden mit einem `#` markiert.
 
+### `parse(string)`
+
+Liest die gegebene `string` Darstellung eines Labyrinths und fügt bzw. entfernt Kanten, so dass das Objekt die Darstellung entspricht.
+
 #### Beispiel
 
 ```python
