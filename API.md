@@ -33,7 +33,7 @@ Die Breite des Labyrinths
 Die Höhe des Labyrinths
 
 ### `add_edge(v1, v2)`
-Fügt eine Kante zwischen den Punkten `v1` und `v2`, wobei ein Punkt ein Tupel aus zwei `int` zwischen `1` und `width` bzw. `height` ist. Liegt `v1` oder `v2` nicht auf dem Graph, oder liegen `v1` und `v2` nicht nebeneinander, so wird der Befehl ignoriert.
+Fügt eine Kante zwischen den Punkten `v1` und `v2` hinzu, wobei ein Punkt ein Tupel aus zwei `int` zwischen `1` und `width` bzw. `height` ist. Liegt `v1` oder `v2` nicht auf dem Graph, oder liegen `v1` und `v2` nicht nebeneinander, so wird der Befehl ignoriert.
 
 #### Beispiel
 ```python
