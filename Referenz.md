@@ -190,19 +190,19 @@ with Balancer(serial.Serial(0)) as balancer:
     pass
 ```
 
-### `serial`:
+### `serial`
 Die `serial.Serial` Klasse, die im Konstruktor übergeben wurde. 
 
-### `width`:
+### `width`
 Die Breite des Touchscreens. *Standard:* 580
 
-### `height`:
+### `height`
 Die Höhe des Touchscreens. *Standard:* 580
 
-### `padding`:
+### `padding`
 Der Abstand vom Rand, der nicht ansteuerbar ist. *Standard:* 25
 
-### `command_queue`:
+### `command_queue`
 Eine Liste von Befehlen, die nacheinander bei der Ausführung von `start_listening()` versendet werden. Ein Befehl wird in einem Tupel `(force_reset, t, u)` gespeichert, bestehend aus einem `bool` und zwei `int`, wobei `t` die x-Koordinate und `u` die y-Koordinate bezeichnen. `force_reset` gibt an, ob die Servomotoren auf den Anfangswerten zurückgesetzt werden soll.
 
 ```python
@@ -212,7 +212,7 @@ command = (True, 290, 290)    # entspricht dem Befehl "!290,290"
 
 *Standard:* `[]`
 
-### `response_handler`:
+### `response_handler`
 Eine Funktion, die ausgeführt wird, wann immer `start_listening()` ausgeführt wird und `Balancer` eine Antwort vom Balancierer bekommt. Die Funktion soll der Form `response_handler(destination, response)` sein, wobei `destination = (t, u)` der Zielpunkt des aktuellen Befehls und `response = (balanced, t, u)` die Antwort ist, bestehend aus einem `bool balanced` und zwei `int`s.
 
 ```python
@@ -222,7 +222,7 @@ response = (False, 290, 290)  # entspricht der Antwort ":290,290"
 
 *Standard:* `None`
 
-### `balance_handler`:
+### `balance_handler`
 Eine Funktion, die ausgeführt wird, wann immer `start_listening()` ausgeführt wird und die Kugel sich balanciert hat. Die Funktion soll der Form `balance_handler(destination, response, destination_reached)` sein, wobei `destination` und `response` wie in `response_handler` definiert ist und `destination_reached` ein `bool` ist, der angibt, ob die Kugel `destination` schon erreicht hat oder nicht, siehe `destination_reached` Eigenschaft.
 
 *Standard:* `None`
